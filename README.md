@@ -29,7 +29,7 @@ alt="Typing SVG"/>
       alt="Email"/>
   </a>
 
-  <a href="https://www.linkedin.com/in/amith-maximus-2b9551420/">
+  <a href="https://www.linkedin.com/in/amith-maximus-187332377/">
     <img
       src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn"/>
@@ -460,7 +460,7 @@ src="https://img.shields.io/badge/Email-00BFFF?style=for-the-badge&logo=gmail&lo
 alt="Email"/>
 </a>
 
-<a href="https://www.linkedin.com/in/amith-maximus-2b9551420/">
+<a href="https://www.linkedin.com/in/amith-maximus-187332377/">
 <img
 src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"
 alt="LinkedIn"/>
